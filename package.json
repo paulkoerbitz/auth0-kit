@@ -1,0 +1,35 @@
+{
+  "name": "auth0-cloud-kit",
+  "version": "0.1.0",
+  "private": true,
+  "description": "Auth0-Login mit Bridge zu Lovable Cloud (Supabase) Sessions",
+  "type": "module",
+  "main": "dist/index.js",
+  "module": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": [
+    "dist",
+    "supabase"
+  ],
+  "scripts": {
+    "build": "tsup src/index.ts --format esm --dts --external react --external react-dom --external react-router-dom --external @auth0/auth0-react --external @supabase/supabase-js",
+    "prepare": "npm run build"
+  },
+  "peerDependencies": {
+    "@auth0/auth0-react": "^2.0.0",
+    "@supabase/supabase-js": "^2.0.0",
+    "react": ">=18",
+    "react-router-dom": ">=6"
+  },
+  "devDependencies": {
+    "@auth0/auth0-react": "^2.2.4",
+    "@supabase/supabase-js": "^2.45.0",
+    "@types/react": "^18.3.0",
+    "react": "^18.3.1",
+    "react-router-dom": "^6.26.0",
+    "tsup": "^8.0.0",
+    "typescript": "^5.5.0",
+    "react-dom": "^18.3.1",
+    "@types/react-dom": "^18.3.0"
+  }
+}
